@@ -1,0 +1,302 @@
+newmtl Part1Mtl
+Material Color
+Ka 0.101145 0.0986892 0.103634
+Kd 0.101145 0.0986892 0.103634
+Ks 0.00436312 0.00425718 0.00447049 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part2Mtl
+Material Color
+Ka 1 0.0891935 0
+Kd 1 0.0891935 0
+Ks 0.0431373 0.00384756 0 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part514Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0161167 0.0159 0.016555 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part516Mtl
+Material Color
+Ka 0.176774 0.173439 0.183549
+Kd 0.176774 0.173439 0.183549
+Ks 0.00762556 0.00748168 0.0079178 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part524Mtl
+Material Color
+Ka 0.311181 0.306635 0.320382
+Kd 0.311181 0.306635 0.320382
+Ks 0.0134235 0.0132274 0.0138204 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part525Mtl
+Material Color
+Ka 0.238828 0.234895 0.2468
+Kd 0.238828 0.234895 0.2468
+Ks 0.0103024 0.0101327 0.0106463 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part539Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 7.09834e-05 7.09834e-05 7.09834e-05 
+
+d 1
+
+Ns 0
+
+map_Ka Part539_diff.png
+map_Kd Part539_diff.png
+map_d Part539_diff.png
+
+map_Bump Part539_nmap.png
+
+map_Ns Part539_spec.png
+
+newmtl Part565Mtl
+Material Color
+Ka 0.108711 0.0986892 0.106156
+Kd 0.108711 0.0986892 0.106156
+Ks 0.0046895 0.00425718 0.00457928 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part643Mtl
+Material Color
+Ka 0.166872 0.154152 0.163641
+Kd 0.166872 0.154152 0.163641
+Ks 0.00719841 0.00664971 0.00705901 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part688Mtl
+Material Color
+Ka 0.302126 0.293216 0.311181
+Kd 0.302126 0.293216 0.311181
+Ks 0.201417 0.195477 0.207454 
+
+d 1
+
+Ns 255
+
+map_Ka Part688_diff.png
+map_Kd Part688_diff.png
+map_d Part688_diff.png
+
+map_Bump Part688_nmap.png
+
+map_Ns Part688_spec.png
+
+newmtl Part1123Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.249077 0.245727 0.25585 
+
+d 1
+
+Ns 255
+
+map_Ka Part688_diff.png
+map_Kd Part688_diff.png
+map_d Part688_diff.png
+
+map_Bump Part688_nmap.png
+
+map_Ns Part688_spec.png
+
+newmtl Part1492Mtl
+Material Color
+Ka 0.173439 0.173439 0.180144
+Kd 0.173439 0.173439 0.180144
+Ks 0.00748168 0.00748168 0.00777093 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part2369Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.00538098 0.00491424 0.00526213 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part1643Mtl
+Material Color
+Ka 0.173439 0.173439 0.180144
+Kd 0.173439 0.173439 0.180144
+Ks 0.0686955 0.0686955 0.0713513 
+
+d 1
+
+Ns 0
+
+newmtl Part1719Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.0494072 0.0451216 0.0483159 
+
+d 1
+
+Ns 0
+
+newmtl Part2213Mtl
+Material Color
+Ka 0.618686 0.618686 0.618686
+Kd 0.618686 0.618686 0.618686
+Ks 0.245048 0.245048 0.245048 
+
+d 1
+
+Ns 0
+
+newmtl Part2201Mtl
+Material Color
+Ka 0.315763 0 0
+Kd 0.315763 0 0
+Ks 0.125067 0 0 
+
+d 1
+
+Ns 0
+
+newmtl Part2207Mtl
+Material Color
+Ka 0.284452 0.284452 0.284452
+Kd 0.284452 0.284452 0.284452
+Ks 0.112665 0.112665 0.112665 
+
+d 1
+
+Ns 0
+
+newmtl Part2446Mtl
+Material Color
+Ka 0.042987 0.042987 0.042987
+Kd 0.042987 0.042987 0.042987
+Ks 0.00185434 0.00185434 0.00185434 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
